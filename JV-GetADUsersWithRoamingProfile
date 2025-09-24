@@ -1,0 +1,4 @@
+Get-ADUser -Filter * -Properties ProfilePath, Enabled |
+    Where-Object { $_.ProfilePath -ne $null -and $_.ProfilePath -ne "" } |
+    Select-Object SamAccountName, ProfilePath, Enabled |
+    Sort-Object SamAccountName
