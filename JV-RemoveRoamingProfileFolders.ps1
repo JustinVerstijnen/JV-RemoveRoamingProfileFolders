@@ -1,4 +1,4 @@
-$fullPath = "D:\Profiles\arno.jonkers.V6\Appdata"
+$fullPath = "path/to/file"
 $literalPath = "\\?\$fullpath"
 
 takeown /F $fullPath /R /D Y
