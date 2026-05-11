@@ -1,4 +1,5 @@
-$fullPath = "path/to/file"
+# Make sure to run PowerShell as administrator to make the script work
+$fullPath = "D:\Profiles\luite.weijs.V6"
 $literalPath = "\\?\$fullpath"
 
 takeown /F $fullPath /R /D Y
