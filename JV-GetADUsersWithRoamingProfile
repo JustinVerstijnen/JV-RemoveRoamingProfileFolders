@@ -1,3 +1,4 @@
+# Run as Administrator to actually get results
 Get-ADUser -Filter * -Properties ProfilePath, Enabled |
     Where-Object { $_.ProfilePath -ne $null -and $_.ProfilePath -ne "" } |
     Select-Object SamAccountName, ProfilePath, Enabled |
